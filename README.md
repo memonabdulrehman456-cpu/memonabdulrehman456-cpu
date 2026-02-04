@@ -1,16 +1,35 @@
-## Hi there 👋
+# Abdul Rehman Memon
 
-<!--
-**memonabdulrehman456-cpu/memonabdulrehman456-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python Developer | Data Science Learner
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👋 About Me
+
+I am a Python developer and Data Science learner, focused on building strong programming and data analysis skills through practical projects.
+
+I am actively looking for an opportunity in a software house as a **Python / Data Science Intern**.
+
+---
+
+## 🛠 Skills
+
+- Python Programming (Core)
+- Data Analysis (Pandas, NumPy)
+- Data Visualization (Matplotlib, Seaborn)
+- MS Office (Excel, Word, PowerPoint)
+
+---
+
+## 📌 Projects (In Progress)
+
+- Student Result Analysis (Python + Pandas)
+- Data Visualization Projects (Matplotlib & Seaborn)
+- Excel Data Cleaning Practice
+
+---
+
+## 📫 Contact
+
+- LinkedIn: https://www.linkedin.com/in/memonabdulrehman456  
+- Email: memonabdulrehman456@gmail.com
